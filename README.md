@@ -23,4 +23,4 @@ npm run dev
 
 ## 作者
 
-王祥宇（Sean）— [作品集](https://yoya9933.page)
+Sean— [作品集](https://yoya9933.page)
